@@ -1,0 +1,31 @@
+
+# Gradle generated files
+/.gradle/
+
+# Android captures
+/captures/
+
+# Gradle wrapper files
+!gradle-wrapper.jar
+!/gradlew
+!/gradlew.bat
+
+# Machine-specific configuration
+/local.properties
+
+# Flutter generated files
+GeneratedPluginRegistrant.java
+
+# Native build cache
+.cxx/
+
+# Signing credentials
+key.properties
+**/*.keystore
+**/*.jks
+
+# Allow Android Java source files
+!/app/
+!/app/src/
+!/app/src/main/
+!/app/src/main/java/

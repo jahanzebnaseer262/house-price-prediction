@@ -1,0 +1,83 @@
+
+# ==========================================
+# Python virtual environments
+# ==========================================
+.venv/
+venv/
+env/
+
+# ==========================================
+# Python cache files
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Python testing and coverage
+# ==========================================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# IDE and operating system files
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Flutter and Dart generated files
+# ==========================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# ==========================================
+# Android generated files
+# ==========================================
+**/android/.gradle/
+**/android/local.properties
+**/android/key.properties
+**/android/captures/
+
+# ==========================================
+# iOS generated files
+# ==========================================
+**/ios/Flutter/.last_build_id
+**/ios/Pods/
+**/ios/.symlinks/
+
+# ==========================================
+# Dataset files (keep locally)
+# ==========================================
+data/raw/*.csv
+data/processed/*.csv
+
+# ==========================================
+# Temporary inspection files
+# ==========================================
+inspection_report.txt
+project_structure.txt
+
+# ==========================================
+# Generated location data
+# ==========================================
+location_candidates.csv
+locations_full.csv
