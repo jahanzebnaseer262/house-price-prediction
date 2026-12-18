@@ -55,7 +55,7 @@ The development process included:
 
 The home screen introduces GharKiKeemat and provides access to the property price prediction feature.
 
-![GharKiKeemat home screen](docs/images/home-screen.webp)
+![GharKiKeemat home screen](docs/images/prediction-result.webp)
 
 ### 2. Property Details
 
@@ -73,7 +73,7 @@ The application displays a loading indicator while ONNX Runtime performs inferen
 
 The application displays the estimated price in PKR, Crore, and Lakh, together with the submitted property details.
 
-![Property price prediction result](docs/images/prediction-result.webp)
+![Property price prediction result](docs/images/home-screen.webp)
 
 **Offline verification:** The screenshots were captured with airplane mode enabled. The application successfully generated and displayed a prediction without an internet connection.
 
@@ -312,20 +312,20 @@ The project also retains the original backend implementation:
 
 ```text
 FLUTTER CLIENT
-      |
-      v
-  FASTAPI API
-      |
-      v
+     |
+     v
+ FASTAPI API
+     |
+     v
 REQUEST VALIDATION
-      |
-      v
+     |
+     v
 JOBLIB MODEL PIPELINE
-      |
-      v
+     |
+     v
 EXTRA TREES REGRESSOR
-      |
-      v
+     |
+     v
 PREDICTED PRICE
 ```
 
